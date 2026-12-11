@@ -9,7 +9,7 @@ Ce dépôt contient **mon TP de la séance 1**, une séance de **révision** : P
 | **1** | **Partie 1 · Pratiquer** : 30 exercices en 5 sections : les quatre structures, traiter (boucle et fonction), lire et écrire des fichiers, réagir aux erreurs, le Titanic sans bibliothèque | environ 2 h | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s01/blob/main/tp-seance-01.ipynb) |
 | **2** | **Partie 2 · Mini‑projet Titanic** : le dossier des passagers : typer les 12 colonnes, compter les trous, calculer des taux de survie, puis écrire `s1_passagers.json` et `s1_resume.json` | environ 45 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s01/blob/main/mini-projet-01/mini-projet-01.ipynb) |
 
-📽️ **Diapos de la séance** : [les feuilleter sur la page du cours](https://yelallioui.github.io/python-for-ds/#diapos-s1) ou [télécharger le PDF](https://yelallioui.github.io/python-for-ds/presentations/Diapos-S1-Python.pdf). Les notebooks y renvoient par numéro de diapo.
+📽️ **Page de la séance** : [programme, plan des diapos et aide-mémoire](https://yelallioui.github.io/python-for-ds/seance-1-rappels-python/) sur le site du cours, ou les diapos en [PDF](https://yelallioui.github.io/python-for-ds/presentations/Diapos-S1-Python.pdf). Les notebooks y renvoient par numéro de diapo.
 
 ---
 
